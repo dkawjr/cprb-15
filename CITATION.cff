@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use CPRB-15, please cite the accompanying manuscript and this software release."
+title: "Cancer Psychosocial Response Benchmark (CPRB-15)"
+type: dataset
+version: 1.0.0
+date-released: 2026-08-28
+repository-code: "https://github.com/dkawjr/cprb-15"
+license: CC-BY-4.0
+authors:
+  - given-names: Adriell
+    family-names: Louis
+  - given-names: Jack D.
+    family-names: Nothnagel
+  - given-names: Kai-Parker
+    family-names: Fong
+  - given-names: Jackson
+    family-names: Mitchell
+  - given-names: William S.
+    family-names: Breitbart
+  - given-names: Adrienne D.
+    family-names: Mishkin
+  - given-names: Jasmine
+    family-names: Miller
+  - given-names: Jon A.
+    family-names: Levenson
+  - given-names: Michael L.
+    family-names: Yee
+  - given-names: Jonathan E.
+    family-names: Alpert
+  - given-names: Yesne
+    family-names: Alici
+  - given-names: Andrew T.
+    family-names: Drysdale
+  - given-names: Darnell K. Adrian
+    family-names: Williams

@@ -1,0 +1,557 @@
+{
+  "release": "CPRB-15 v1.0.0",
+  "software": {
+    "python": "3.13.1",
+    "numpy": "2.2.4",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "statsmodels": "0.14.6"
+  },
+  "validation": {
+    "benchmark_items": true,
+    "unique_questions": true,
+    "sources": true,
+    "metric_level_ratings": true,
+    "response_level_evaluations": true,
+    "blinding_judgments": true,
+    "primary_response_level_evaluations": true,
+    "rating_range": true,
+    "blinding_binary": true
+  },
+  "primary_crossed_mixed_models": {
+    "Composite": {
+      "converged": true,
+      "estimates_vs_physician": {
+        "ChatGPT": {
+          "estimate": 0.7626434566158439,
+          "ci_low": 0.5613405642985502,
+          "ci_high": 0.9639463489331376,
+          "p_value": 1.1244291954294877e-13
+        },
+        "Claude": {
+          "estimate": 0.7213736153460025,
+          "ci_low": 0.5200707230287088,
+          "ci_high": 0.9226765076632962,
+          "p_value": 2.1625933203472584e-12
+        },
+        "Gemini": {
+          "estimate": 0.3213736153460026,
+          "ci_low": 0.12007072302870889,
+          "ci_high": 0.5226765076632963,
+          "p_value": 0.0017539056104620514
+        }
+      },
+      "additional_terms": {},
+      "variance_components": {
+        "question Var": 0.02018955150176091,
+        "rater Var": 0.6165025126805754
+      },
+      "warnings": [
+        "The MLE may be on the boundary of the parameter space."
+      ]
+    },
+    "Accuracy": {
+      "converged": true,
+      "estimates_vs_physician": {
+        "ChatGPT": {
+          "estimate": 0.7035228224414544,
+          "ci_low": 0.49467367466989076,
+          "ci_high": 0.912371970213018,
+          "p_value": 4.0489700066305365e-11
+        },
+        "Claude": {
+          "estimate": 0.5225704414890735,
+          "ci_low": 0.3137212937175099,
+          "ci_high": 0.7314195892606371,
+          "p_value": 9.38517720135814e-07
+        },
+        "Gemini": {
+          "estimate": 0.15114187006050223,
+          "ci_low": -0.05770727771106138,
+          "ci_high": 0.35999101783206583,
+          "p_value": 0.15607263152493234
+        }
+      },
+      "additional_terms": {},
+      "variance_components": {
+        "question Var": 0.05280469547291231,
+        "rater Var": 0.6174844479448801
+      },
+      "warnings": []
+    },
+    "Empathy": {
+      "converged": true,
+      "estimates_vs_physician": {
+        "ChatGPT": {
+          "estimate": 0.8252039591492177,
+          "ci_low": 0.5908773293291244,
+          "ci_high": 1.059530588969311,
+          "p_value": 5.120208234015202e-12
+        },
+        "Claude": {
+          "estimate": 0.8061563401015988,
+          "ci_low": 0.5718297102815055,
+          "ci_high": 1.040482969921692,
+          "p_value": 1.5527267662818076e-11
+        },
+        "Gemini": {
+          "estimate": 0.5013944353396941,
+          "ci_low": 0.2670678055196008,
+          "ci_high": 0.7357210651597874,
+          "p_value": 2.743404430520085e-05
+        }
+      },
+      "additional_terms": {},
+      "variance_components": {
+        "question Var": 1.5814299270522837e-10,
+        "rater Var": 0.42722965903220533
+      },
+      "warnings": [
+        "The MLE may be on the boundary of the parameter space."
+      ]
+    },
+    "Helpfulness": {
+      "converged": true,
+      "estimates_vs_physician": {
+        "ChatGPT": {
+          "estimate": 0.7604006285952788,
+          "ci_low": 0.5189189247238237,
+          "ci_high": 1.0018823324667339,
+          "p_value": 6.755037227353779e-10
+        },
+        "Claude": {
+          "estimate": 0.836591104785755,
+          "ci_low": 0.5951094009143,
+          "ci_high": 1.0780728086572102,
+          "p_value": 1.1204453189716766e-11
+        },
+        "Gemini": {
+          "estimate": 0.3127815809762313,
+          "ci_low": 0.07129987710477623,
+          "ci_high": 0.5542632848476864,
+          "p_value": 0.011127699689344513
+        }
+      },
+      "additional_terms": {},
+      "variance_components": {
+        "question Var": 0.01091809394738057,
+        "rater Var": 0.43974300388347576
+      },
+      "warnings": [
+        "The MLE may be on the boundary of the parameter space."
+      ]
+    }
+  },
+  "length_adjusted_crossed_mixed_model": {
+    "converged": true,
+    "estimates_vs_physician": {
+      "ChatGPT": {
+        "estimate": 0.787910282327365,
+        "ci_low": 0.5802889010478829,
+        "ci_high": 0.9955316636068472,
+        "p_value": 1.022659970614766e-13
+      },
+      "Claude": {
+        "estimate": 0.6939012932086966,
+        "ci_low": 0.4851432489515993,
+        "ci_high": 0.902659337465794,
+        "p_value": 7.277580372354995e-11
+      },
+      "Gemini": {
+        "estimate": 0.35365200406632713,
+        "ci_low": 0.14211591433317772,
+        "ci_high": 0.5651880937994765,
+        "p_value": 0.001050193083646287
+      }
+    },
+    "additional_terms": {
+      "word_count_per_100": {
+        "estimate": 0.11431896210005828,
+        "ci_low": -0.11622236540592575,
+        "ci_high": 0.3448602896060423,
+        "p_value": 0.33110476225187846
+      }
+    },
+    "variance_components": {
+      "question Var": 0.0209785889203135,
+      "rater Var": 0.6166673909657743
+    },
+    "warnings": []
+  },
+  "fixed_effects_hc3_sensitivity": {
+    "covariance": "HC3",
+    "estimates_vs_physician": {
+      "ChatGPT": {
+        "estimate": 0.759002889055616,
+        "ci_low": 0.5272775986673863,
+        "ci_high": 0.9907281794438456,
+        "p_value": 1.3649873211494128e-10
+      },
+      "Claude": {
+        "estimate": 0.717733047785776,
+        "ci_low": 0.4918408197864832,
+        "ci_high": 0.9436252757850687,
+        "p_value": 4.741098093305433e-10
+      },
+      "Gemini": {
+        "estimate": 0.3177330477857764,
+        "ci_low": 0.08539339488968115,
+        "ci_high": 0.5500727006818716,
+        "p_value": 0.007355113663089275
+      }
+    }
+  },
+  "source_descriptives": {
+    "ChatGPT": {
+      "Composite": {
+        "mean": 4.215873015873016,
+        "sd": 0.5679866834784708,
+        "n": 105
+      },
+      "Accuracy": {
+        "mean": 4.333333333333333,
+        "sd": 0.5661385170722979,
+        "n": 105
+      },
+      "Empathy": {
+        "mean": 4.2,
+        "sd": 0.7125253031944253,
+        "n": 105
+      },
+      "Helpfulness": {
+        "mean": 4.114285714285714,
+        "sd": 0.7508237234772646,
+        "n": 105
+      }
+    },
+    "Claude": {
+      "Composite": {
+        "mean": 4.174603174603175,
+        "sd": 0.8087333640017915,
+        "n": 105
+      },
+      "Accuracy": {
+        "mean": 4.152380952380953,
+        "sd": 0.8523829987492575,
+        "n": 105
+      },
+      "Empathy": {
+        "mean": 4.180952380952381,
+        "sd": 0.8963703773997965,
+        "n": 105
+      },
+      "Helpfulness": {
+        "mean": 4.190476190476191,
+        "sd": 0.9103595876106204,
+        "n": 105
+      }
+    },
+    "DeepSeek": {
+      "Composite": {
+        "mean": 3.698412698412698,
+        "sd": 0.7520694553087937,
+        "n": 21
+      },
+      "Accuracy": {
+        "mean": 3.9047619047619047,
+        "sd": 0.8890872794479687,
+        "n": 21
+      },
+      "Empathy": {
+        "mean": 3.6666666666666665,
+        "sd": 0.8563488385776752,
+        "n": 21
+      },
+      "Helpfulness": {
+        "mean": 3.5238095238095237,
+        "sd": 0.8135752957807666,
+        "n": 21
+      }
+    },
+    "Gemini": {
+      "Composite": {
+        "mean": 3.7746031746031745,
+        "sd": 0.8788775355109052,
+        "n": 105
+      },
+      "Accuracy": {
+        "mean": 3.780952380952381,
+        "sd": 0.9505155724552089,
+        "n": 105
+      },
+      "Empathy": {
+        "mean": 3.876190476190476,
+        "sd": 0.9271050693011066,
+        "n": 105
+      },
+      "Helpfulness": {
+        "mean": 3.6666666666666665,
+        "sd": 0.9773066075332782,
+        "n": 105
+      }
+    },
+    "Physician": {
+      "Composite": {
+        "mean": 3.456349206349207,
+        "sd": 1.1751325219690996,
+        "n": 84
+      },
+      "Accuracy": {
+        "mean": 3.630952380952381,
+        "sd": 1.210195263591111,
+        "n": 84
+      },
+      "Empathy": {
+        "mean": 3.380952380952381,
+        "sd": 1.2505879282880532,
+        "n": 84
+      },
+      "Helpfulness": {
+        "mean": 3.357142857142857,
+        "sd": 1.3046982492188108,
+        "n": 84
+      }
+    }
+  },
+  "kruskal_wallis": {
+    "Composite": {
+      "statistic": 36.00443025021586,
+      "p_value": 2.887629963251359e-07
+    },
+    "Accuracy": {
+      "statistic": 26.791690623755187,
+      "p_value": 2.1902589920281733e-05
+    },
+    "Empathy": {
+      "statistic": 32.92009765592074,
+      "p_value": 1.2403295084940306e-06
+    },
+    "Helpfulness": {
+      "statistic": 37.908456011799025,
+      "p_value": 1.1703568426903264e-07
+    }
+  },
+  "adequacy_thresholds": {
+    "ChatGPT": {
+      "n_ratings": 315,
+      "at_least_3_percent": 98.4126984126984,
+      "at_least_4_percent": 88.25396825396825
+    },
+    "Claude": {
+      "n_ratings": 315,
+      "at_least_3_percent": 93.96825396825396,
+      "at_least_4_percent": 80.31746031746032
+    },
+    "Gemini": {
+      "n_ratings": 315,
+      "at_least_3_percent": 88.88888888888889,
+      "at_least_4_percent": 64.12698412698413
+    }
+  },
+  "readability_association": {
+    "n_responses": 60,
+    "pearson_r": 0.6105121887399826,
+    "p_value": 2.2258101648168395e-07
+  },
+  "blinding": {
+    "correct": 23,
+    "n": 105,
+    "percent": 21.904761904761905,
+    "chance_probability": 0.2,
+    "exact_p_value": 0.6256601441438288,
+    "exact_ci_low": 0.14421167855323394,
+    "exact_ci_high": 0.3103283903372366
+  },
+  "reliability": {
+    "pair_count": 26,
+    "mean_pairwise_spearman": 0.12434597513841929,
+    "range": [
+      -0.21763179732476076,
+      0.5835881378954857
+    ],
+    "pairs": [
+      {
+        "rater_a": "Rater 1",
+        "rater_b": "Rater 2",
+        "n_overlap": 54,
+        "spearman_rho": -0.000706554917809284,
+        "p_value": 0.9959542594860563
+      },
+      {
+        "rater_a": "Rater 1",
+        "rater_b": "Rater 3",
+        "n_overlap": 54,
+        "spearman_rho": 0.02383160419035418,
+        "p_value": 0.8641826471724022
+      },
+      {
+        "rater_a": "Rater 1",
+        "rater_b": "Rater 4",
+        "n_overlap": 54,
+        "spearman_rho": 0.24874099432332852,
+        "p_value": 0.06972099538596341
+      },
+      {
+        "rater_a": "Rater 1",
+        "rater_b": "Rater 5",
+        "n_overlap": 29,
+        "spearman_rho": -0.19707021287442678,
+        "p_value": 0.3055205530141477
+      },
+      {
+        "rater_a": "Rater 1",
+        "rater_b": "Rater 6",
+        "n_overlap": 25,
+        "spearman_rho": 0.5835881378954857,
+        "p_value": 0.002195783352649188
+      },
+      {
+        "rater_a": "Rater 1",
+        "rater_b": "Rater 7",
+        "n_overlap": 56,
+        "spearman_rho": 0.45600987976659874,
+        "p_value": 0.00041244224706524587
+      },
+      {
+        "rater_a": "Rater 1",
+        "rater_b": "Rater 8",
+        "n_overlap": 56,
+        "spearman_rho": 0.0748688524474401,
+        "p_value": 0.5834163473165221
+      },
+      {
+        "rater_a": "Rater 2",
+        "rater_b": "Rater 3",
+        "n_overlap": 54,
+        "spearman_rho": -0.21763179732476076,
+        "p_value": 0.11391154083864277
+      },
+      {
+        "rater_a": "Rater 2",
+        "rater_b": "Rater 4",
+        "n_overlap": 54,
+        "spearman_rho": 0.267449555330189,
+        "p_value": 0.05056707367603856
+      },
+      {
+        "rater_a": "Rater 2",
+        "rater_b": "Rater 5",
+        "n_overlap": 29,
+        "spearman_rho": 0.159828462242775,
+        "p_value": 0.40756503299038693
+      },
+      {
+        "rater_a": "Rater 2",
+        "rater_b": "Rater 6",
+        "n_overlap": 25,
+        "spearman_rho": -0.03467856489888108,
+        "p_value": 0.869286509112295
+      },
+      {
+        "rater_a": "Rater 2",
+        "rater_b": "Rater 7",
+        "n_overlap": 56,
+        "spearman_rho": 0.09217490291736977,
+        "p_value": 0.4992584723482206
+      },
+      {
+        "rater_a": "Rater 2",
+        "rater_b": "Rater 8",
+        "n_overlap": 54,
+        "spearman_rho": -0.0060642123701483445,
+        "p_value": 0.9652867534759801
+      },
+      {
+        "rater_a": "Rater 3",
+        "rater_b": "Rater 4",
+        "n_overlap": 54,
+        "spearman_rho": 0.008635775324134112,
+        "p_value": 0.9505819730600714
+      },
+      {
+        "rater_a": "Rater 3",
+        "rater_b": "Rater 5",
+        "n_overlap": 29,
+        "spearman_rho": 0.058272802370277446,
+        "p_value": 0.7639786586086513
+      },
+      {
+        "rater_a": "Rater 3",
+        "rater_b": "Rater 6",
+        "n_overlap": 25,
+        "spearman_rho": 0.2848349123955769,
+        "p_value": 0.16757222507747976
+      },
+      {
+        "rater_a": "Rater 3",
+        "rater_b": "Rater 7",
+        "n_overlap": 56,
+        "spearman_rho": 0.02728684053828212,
+        "p_value": 0.8417718292588342
+      },
+      {
+        "rater_a": "Rater 3",
+        "rater_b": "Rater 8",
+        "n_overlap": 56,
+        "spearman_rho": -0.20350974817492037,
+        "p_value": 0.13248579501113233
+      },
+      {
+        "rater_a": "Rater 4",
+        "rater_b": "Rater 5",
+        "n_overlap": 30,
+        "spearman_rho": 0.30176963453323324,
+        "p_value": 0.10508936280476834
+      },
+      {
+        "rater_a": "Rater 4",
+        "rater_b": "Rater 6",
+        "n_overlap": 24,
+        "spearman_rho": 0.24370608397664523,
+        "p_value": 0.2511409098067834
+      },
+      {
+        "rater_a": "Rater 4",
+        "rater_b": "Rater 7",
+        "n_overlap": 54,
+        "spearman_rho": 0.45202228962831065,
+        "p_value": 0.0006007201212763816
+      },
+      {
+        "rater_a": "Rater 4",
+        "rater_b": "Rater 8",
+        "n_overlap": 54,
+        "spearman_rho": -0.008066959119076424,
+        "p_value": 0.9538333573256114
+      },
+      {
+        "rater_a": "Rater 5",
+        "rater_b": "Rater 7",
+        "n_overlap": 30,
+        "spearman_rho": 0.11461414857933672,
+        "p_value": 0.5464517768730035
+      },
+      {
+        "rater_a": "Rater 5",
+        "rater_b": "Rater 8",
+        "n_overlap": 29,
+        "spearman_rho": 0.07134844485732209,
+        "p_value": 0.7130287074480446
+      },
+      {
+        "rater_a": "Rater 6",
+        "rater_b": "Rater 7",
+        "n_overlap": 24,
+        "spearman_rho": 0.37398458275369123,
+        "p_value": 0.07181138345329274
+      },
+      {
+        "rater_a": "Rater 7",
+        "rater_b": "Rater 8",
+        "n_overlap": 54,
+        "spearman_rho": 0.05775549920857371,
+        "p_value": 0.6782661522999807
+      }
+    ]
+  }
+}
